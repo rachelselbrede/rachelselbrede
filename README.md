@@ -3,7 +3,3 @@
 </p>
 
 <h1 align="center">Hi, I'm Rachel 🦦</h1>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,python,git" alt="JavaScript, TypeScript, HTML, Python, Git" />
-</p>
